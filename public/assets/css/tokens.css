@@ -1,0 +1,84 @@
+/* =========================================================================
+   设计令牌（Design Tokens）
+   设计方向：临床档案 / Clinical Ledger
+   —— 纸张质感 + 深墨绿 + 宋体衬线大标题 + 等宽字体编号，强调"病历、档案、秩序"
+   全部颜色、字号、间距、动效集中在此，便于后续统一调整。
+   ========================================================================= */
+:root {
+  /* 纸张与油墨 */
+  --paper: #f4f1e9;
+  --paper-2: #fbfaf6;
+  --paper-3: #eae5da;
+  --ink: #14201e;
+  --ink-2: #394744;
+  --muted: #6c7b77;
+  --line: #d8d2c4;
+  --line-strong: #b6ae9c;
+
+  /* 主色：医院青（取自导诊牌与手术衣的中医青绿） */
+  --teal: #0c5e53;
+  --teal-deep: #083f39;
+  --teal-soft: #dbeae5;
+  --teal-glow: rgba(12, 94, 83, 0.14);
+
+  /* 辅助色：琥珀（提醒）、朱红（风险）、紫檀（信息）、苔绿（完成） */
+  --amber: #9c600c;
+  --amber-soft: #f4e7d1;
+  --red: #96292b;
+  --red-soft: #f3dedd;
+  --plum: #5c3a57;
+  --plum-soft: #ebe0e9;
+  --moss: #44583a;
+  --moss-soft: #e3e8d9;
+
+  /* 字体：中文衬线做标题，雅黑做正文，等宽做编号 */
+  --font-display: "Songti SC", "SimSun", "STSong", "Noto Serif CJK SC", serif;
+  --font-sans: "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", sans-serif;
+  --font-mono: "Consolas", "SFMono-Regular", ui-monospace, "Liberation Mono", monospace;
+  --font-serif-latin: "Georgia", "Cambria", "Times New Roman", serif;
+
+  /* 字号阶梯 */
+  --fs-xs: 11px;
+  --fs-sm: 12px;
+  --fs-base: 14px;
+  --fs-md: 16px;
+  --fs-lg: 20px;
+  --fs-xl: 26px;
+  --fs-2xl: 34px;
+  --fs-3xl: 46px;
+
+  /* 间距（4px 基准） */
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 24px;
+  --s6: 32px;
+  --s7: 48px;
+  --s8: 64px;
+  --s9: 96px;
+
+  /* 版心与圆角 */
+  --max-w: 1220px;
+  --r-sm: 2px;
+  --r-md: 4px;
+  --r-lg: 8px;
+
+  /* 硬阴影（印刷感，不用模糊光晕） */
+  --shadow-hard: 4px 4px 0 rgba(20, 32, 30, 0.12);
+  --shadow-lift: 6px 6px 0 rgba(20, 32, 30, 0.16);
+  --shadow-paper: 0 1px 0 rgba(20, 32, 30, 0.06), 0 12px 28px -18px rgba(20, 32, 30, 0.35);
+
+  /* 动效 */
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --dur-fast: 140ms;
+  --dur: 240ms;
+  --dur-slow: 520ms;
+
+  /* 层级 */
+  --z-rail: 20;
+  --z-header: 40;
+  --z-dropdown: 60;
+  --z-modal: 80;
+  --z-toast: 100;
+}
